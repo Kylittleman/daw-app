@@ -1,0 +1,8 @@
+Salamander Grand Piano
+Recorded by Alexander Holm (Yamaha C5 grand piano).
+Licensed under Creative Commons Attribution 3.0 (CC-BY 3.0):
+https://creativecommons.org/licenses/by/3.0/
+
+These MP3s are the web-ready subset (one note every 3 semitones, A0 to C8)
+published by the Tone.js project: https://tonejs.github.io/audio/salamander/
+Used by this DAW's "Grand" piano sound.

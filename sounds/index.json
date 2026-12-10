@@ -1,0 +1,228 @@
+[
+ {
+  "name": "808 Classic",
+  "path": "808s",
+  "file": "808s/808 Classic.wav",
+  "root": 36,
+  "hold": true
+ },
+ {
+  "name": "808 Long Boom",
+  "path": "808s",
+  "file": "808s/808 Long Boom.wav",
+  "root": 36,
+  "hold": true
+ },
+ {
+  "name": "808 Punchy",
+  "path": "808s",
+  "file": "808s/808 Punchy.wav",
+  "root": 36,
+  "hold": false
+ },
+ {
+  "name": "808 Distorted",
+  "path": "808s",
+  "file": "808s/808 Distorted.wav",
+  "root": 36,
+  "hold": true
+ },
+ {
+  "name": "808 Dirty Mid",
+  "path": "808s",
+  "file": "808s/808 Dirty Mid.wav",
+  "root": 36,
+  "hold": true
+ },
+ {
+  "name": "808 Clean Sub",
+  "path": "808s",
+  "file": "808s/808 Clean Sub.wav",
+  "root": 36,
+  "hold": true
+ },
+ {
+  "name": "Kick Hard",
+  "path": "Kicks",
+  "file": "Kicks/Kick Hard.wav"
+ },
+ {
+  "name": "Kick Punchy",
+  "path": "Kicks",
+  "file": "Kicks/Kick Punchy.wav"
+ },
+ {
+  "name": "Kick Soft",
+  "path": "Kicks",
+  "file": "Kicks/Kick Soft.wav"
+ },
+ {
+  "name": "Kick Knock",
+  "path": "Kicks",
+  "file": "Kicks/Kick Knock.wav"
+ },
+ {
+  "name": "Snare Trap",
+  "path": "Snares",
+  "file": "Snares/Snare Trap.wav"
+ },
+ {
+  "name": "Snare Tight",
+  "path": "Snares",
+  "file": "Snares/Snare Tight.wav"
+ },
+ {
+  "name": "Snare Fat",
+  "path": "Snares",
+  "file": "Snares/Snare Fat.wav"
+ },
+ {
+  "name": "Snare Rim",
+  "path": "Snares",
+  "file": "Snares/Snare Rim.wav"
+ },
+ {
+  "name": "Clap Classic",
+  "path": "Claps",
+  "file": "Claps/Clap Classic.wav"
+ },
+ {
+  "name": "Clap Tight",
+  "path": "Claps",
+  "file": "Claps/Clap Tight.wav"
+ },
+ {
+  "name": "Clap Big",
+  "path": "Claps",
+  "file": "Claps/Clap Big.wav"
+ },
+ {
+  "name": "Hat Closed Tight",
+  "path": "Hi-Hats",
+  "file": "Hi-Hats/Hat Closed Tight.wav"
+ },
+ {
+  "name": "Hat Closed Crisp",
+  "path": "Hi-Hats",
+  "file": "Hi-Hats/Hat Closed Crisp.wav"
+ },
+ {
+  "name": "Hat Closed Soft",
+  "path": "Hi-Hats",
+  "file": "Hi-Hats/Hat Closed Soft.wav"
+ },
+ {
+  "name": "Hat Open",
+  "path": "Hi-Hats",
+  "file": "Hi-Hats/Hat Open.wav"
+ },
+ {
+  "name": "Hat Open Short",
+  "path": "Hi-Hats",
+  "file": "Hi-Hats/Hat Open Short.wav"
+ },
+ {
+  "name": "Perc Rim",
+  "path": "Percs",
+  "file": "Percs/Perc Rim.wav"
+ },
+ {
+  "name": "Perc Woodblock",
+  "path": "Percs",
+  "file": "Percs/Perc Woodblock.wav"
+ },
+ {
+  "name": "Perc Cowbell",
+  "path": "Percs",
+  "file": "Percs/Perc Cowbell.wav"
+ },
+ {
+  "name": "Perc Shaker",
+  "path": "Percs",
+  "file": "Percs/Perc Shaker.wav"
+ },
+ {
+  "name": "Perc Bongo",
+  "path": "Percs",
+  "file": "Percs/Perc Bongo.wav"
+ },
+ {
+  "name": "Perc Snap",
+  "path": "Percs",
+  "file": "Percs/Perc Snap.wav"
+ },
+ {
+  "name": "Keys Dark EP",
+  "path": "Keys",
+  "file": "Keys/Keys Dark EP.wav",
+  "root": 60,
+  "hold": false
+ },
+ {
+  "name": "Bell Pluck",
+  "path": "Keys",
+  "file": "Keys/Bell Pluck.wav",
+  "root": 60,
+  "hold": false
+ },
+ {
+  "name": "Glass Bell",
+  "path": "Keys",
+  "file": "Keys/Glass Bell.wav",
+  "root": 72,
+  "hold": false
+ },
+ {
+  "name": "Pluck Dark",
+  "path": "Synths",
+  "file": "Synths/Pluck Dark.wav",
+  "root": 60,
+  "hold": false
+ },
+ {
+  "name": "Pad Ambient",
+  "path": "Synths",
+  "file": "Synths/Pad Ambient.wav",
+  "root": 60,
+  "hold": true
+ },
+ {
+  "name": "Lead Saw",
+  "path": "Synths",
+  "file": "Synths/Lead Saw.wav",
+  "root": 60,
+  "hold": true
+ },
+ {
+  "name": "Bass Reese",
+  "path": "Synths",
+  "file": "Synths/Bass Reese.wav",
+  "root": 48,
+  "hold": true
+ },
+ {
+  "name": "FX Riser",
+  "path": "FX",
+  "file": "FX/FX Riser.wav"
+ },
+ {
+  "name": "FX Downlifter",
+  "path": "FX",
+  "file": "FX/FX Downlifter.wav"
+ },
+ {
+  "name": "FX Reverse Crash",
+  "path": "FX",
+  "file": "FX/FX Reverse Crash.wav"
+ },
+ {
+  "name": "FX Impact",
+  "path": "FX",
+  "file": "FX/FX Impact.wav"
+ },
+ {
+  "name": "FX Vinyl Crackle",
+  "path": "FX",
+  "file": "FX/FX Vinyl Crackle.wav"
+ }
+]

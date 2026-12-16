@@ -224,5 +224,143 @@
   "name": "FX Vinyl Crackle",
   "path": "FX",
   "file": "FX/FX Vinyl Crackle.wav"
+ },
+ {
+  "name": "Rage Lead",
+  "path": "Rage Synths",
+  "file": "Rage Synths/Rage Lead.wav",
+  "root": 60,
+  "hold": true
+ },
+ {
+  "name": "Arcade Lead",
+  "path": "Rage Synths",
+  "file": "Rage Synths/Arcade Lead.wav",
+  "root": 60,
+  "hold": true
+ },
+ {
+  "name": "Sci-Fi Pluck",
+  "path": "Rage Synths",
+  "file": "Rage Synths/Sci-Fi Pluck.wav",
+  "root": 60,
+  "hold": false
+ },
+ {
+  "name": "Saw Stab Dirty",
+  "path": "Rage Synths",
+  "file": "Rage Synths/Saw Stab Dirty.wav",
+  "root": 60,
+  "hold": false
+ },
+ {
+  "name": "Stab Chord Minor",
+  "path": "Rage Synths",
+  "file": "Rage Synths/Stab Chord Minor.wav",
+  "root": 60,
+  "hold": false
+ },
+ {
+  "name": "Hyper Bell",
+  "path": "Rage Synths",
+  "file": "Rage Synths/Hyper Bell.wav",
+  "root": 72,
+  "hold": false
+ },
+ {
+  "name": "Pad Lush Wide",
+  "path": "Rage Synths",
+  "file": "Rage Synths/Pad Lush Wide.wav",
+  "root": 60,
+  "hold": true
+ },
+ {
+  "name": "Vox Ah Echo",
+  "path": "Vox",
+  "file": "Vox/Vox Ah Echo.wav",
+  "root": 60,
+  "hold": false
+ },
+ {
+  "name": "Vox Ooh Echo",
+  "path": "Vox",
+  "file": "Vox/Vox Ooh Echo.wav",
+  "root": 60,
+  "hold": false
+ },
+ {
+  "name": "Vox Eh Chop",
+  "path": "Vox",
+  "file": "Vox/Vox Eh Chop.wav",
+  "root": 60,
+  "hold": false
+ },
+ {
+  "name": "Vox Hey Chop",
+  "path": "Vox",
+  "file": "Vox/Vox Hey Chop.wav",
+  "root": 67,
+  "hold": false
+ },
+ {
+  "name": "Vox Ahh Sustain",
+  "path": "Vox",
+  "file": "Vox/Vox Ahh Sustain.wav",
+  "root": 60,
+  "hold": true
+ },
+ {
+  "name": "March Snare",
+  "path": "March Drums",
+  "file": "March Drums/March Snare.wav"
+ },
+ {
+  "name": "March Snare Roll",
+  "path": "March Drums",
+  "file": "March Drums/March Snare Roll.wav"
+ },
+ {
+  "name": "March Snare Flam",
+  "path": "March Drums",
+  "file": "March Drums/March Snare Flam.wav"
+ },
+ {
+  "name": "Field Drum Low",
+  "path": "March Drums",
+  "file": "March Drums/Field Drum Low.wav"
+ },
+ {
+  "name": "March Rim Click",
+  "path": "March Drums",
+  "file": "March Drums/March Rim Click.wav"
+ },
+ {
+  "name": "808 Grimy",
+  "path": "808s",
+  "file": "808s/808 Grimy.wav",
+  "root": 36,
+  "hold": true
+ },
+ {
+  "name": "808 Stop Hit",
+  "path": "808s",
+  "file": "808s/808 Stop Hit.wav",
+  "root": 36,
+  "hold": false
+ },
+ {
+  "name": "FX Tape Stop",
+  "path": "FX",
+  "file": "FX/FX Tape Stop.wav"
+ },
+ {
+  "name": "FX Laser Zap",
+  "path": "FX",
+  "file": "FX/FX Laser Zap.wav"
+ },
+ {
+  "name": "FX Stutter Glitch",
+  "path": "FX",
+  "file": "FX/FX Stutter Glitch.wav"
  }
 ]
